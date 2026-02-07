@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You 🌹</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:black;
+  color:white;
+  font-family:Arial, sans-serif;
+  text-align:center;
+}
+
+#message{
+  display:none;
+  max-width:340px;
+  animation: fade 2s;
+}
+
+button{
+  padding:16px 30px;
+  font-size:18px;
+  border:none;
+  border-radius:30px;
+  background:#e63946;
+  color:white;
+  cursor:pointer;
+}
+
+h1{
+  color:#ff4d6d;
+}
+
+p{
+  line-height:1.6;
+  font-size:16px;
+}
+
+.rose{
+  font-size:38px;
+}
+
+@keyframes fade{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div id="start">
+  <button onclick="showLove()">Tap to open 💌</button>
+</div>
+
+<div id="message">
+  <div class="rose">🌹🌹🌹</div>
+  <h1>HAPPY Purpose Day 🌹</h1>
+  <p>Tomorrow, on Purpose Day, I want to speak from a place of calm honesty, not drama or pressure, because some feelings deserve clarity more than noise. Over time, without forcing anything, I realized how your presence quietly started to matter, how conversations felt easier, smiles felt lighter, and silence didn’t feel awkward. This isn’t about promises of forever or big cinematic words, it’s about intention, respect, and choosing to be real. I admire who you are, the way you handle things, the way you stay true to yourself, and that admiration slowly turned into something deeper and sincere. My purpose today is not to rush you, change you, or expect anything unfair, but simply to let you know what’s in my heart with maturity and respect. I believe strong connections start with friendship, honesty, and patience, and I’m willing to walk at a pace that feels right to you. Whatever your answer may be, it will be accepted with grace, because valuing you also means valuing your choice. This moment matters to me, not because of the outcome, but because being honest takes courage, and today my purpose is to be brave, genuine, and kind.💖</p>
+  <div class="rose">🌹🌹🌹</div>
+</div>
+
+<script>
+function showLove(){
+  document.getElementById("start").style.display="none";
+  document.getElementById("message").style.display="block";
+}
+</script>
+
+</body>
+</html>
